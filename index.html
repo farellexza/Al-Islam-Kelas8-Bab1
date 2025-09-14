@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Al-Islam Kelas 8 - Bab 1 (Slide)</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      min-height:100vh;
+      font-family:Arial, Helvetica, sans-serif;
+      background:linear-gradient(135deg,#74ebd5,#9face6);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:30px 15px;
+      color:#0f172a;
+    }
+    .wrap{width:100%;max-width:850px}
+    /* ----- LOGIN BOX ----- */
+    .lock-card{
+      background:white;
+      padding:25px;
+      border-radius:14px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.15);
+      text-align:center;
+    }
+    input[type="password"]{
+      margin-top:15px;
+      width:80%;
+      padding:10px;
+      font-size:1rem;
+      border:1px solid #ccc;
+      border-radius:8px;
+    }
+    .btn{
+      margin-top:12px;
+      padding:10px 20px;
+      border:none;
+      border-radius:8px;
+      font-weight:bold;
+      cursor:pointer;
+      background:linear-gradient(90deg,#ffeb3b,#ffb74d);
+    }
+    .msg{margin-top:8px;color:red;display:none}
+    /* ----- SLIDES ----- */
+    #slides{
+      display:none;
+      background:white;
+      border-radius:14px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.15);
+      overflow:hidden;
+      position:relative;
+    }
+    .slide{
+      display:none;
+      padding:30px;
+      text-align:center;
+      min-height:400px;
+    }
+    .slide.active{display:block}
+    .slide h2{margin-bottom:15px;color:#2c3e50}
+    .arabic{
+      font-size:26px;
+      text-align:right;
+      direction:rtl;
+      margin:15px 0;
+      color:#1f2937;
+    }
+    ul{text-align:left;margin:15px 0 0 30px}
+    li{margin-bottom:8px}
+    /* ----- NAVIGATION ----- */
+    .nav-btns{
+      display:flex;
+      justify-content:space-between;
+      padding:12px;
+      background:#f1f1f1;
+      border-top:1px solid #ddd;
+    }
+    .nav-btns button{
+      padding:8px 18px;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      font-weight:bold;
+      background:linear-gradient(90deg,#74ebd5,#9face6);
+    }
+    /* ----- TITLE BUTTONS ----- */
+    .title-nav{
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px;
+      justify-content:center;
+      background:#2c3e50;
+      padding:12px;
+    }
+    .title-nav button{
+      background:#444;
+      color:white;
+      border:none;
+      border-radius:6px;
+      padding:8px 14px;
+      cursor:pointer;
+      font-weight:bold;
+      transition:0.3s;
+    }
+    .title-nav button.active{
+      background:#ffb74d;
+      color:#000;
+    }
+    .title-nav button:hover{
+      background:#ffeb3b;
+      color:#000;
+    }
+    footer{
+      margin-top:15px;
+      font-size:0.9rem;
+      color:#666;
+      text-align:center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- LOGIN BOX -->
+    <div class="lock-card" id="loginBox">
+      <h1>Al-Islam Kelas 8 — Bab 1</h1>
+      <p>🔒 Masukkan sandi untuk membuka slide</p>
+      <input id="pw" type="password" placeholder="Ketik sandi di sini">
+      <br>
+      <button class="btn" id="enterBtn">Masuk</button>
+      <div class="msg" id="msg">Sandi salah — coba lagi.</div>
+      <p style="margin-top:15px;font-size:0.9rem">Dibuat oleh <b>Farell</b></p>
+    </div>
+
+    <!-- SLIDES -->
+    <div id="slides">
+      <!-- Title Navigation -->
+      <div class="title-nav" id="titleNav"></div>
+
+      <!-- Slide Items -->
+      <div class="slide active" data-title="Ayat">
+        <h2>QS. Ali Imran/3:102</h2>
+        <div class="arabic">
+          يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ حَقَّ تُقَاتِهِ وَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ
+        </div>
+        <p><b>Artinya:</b> Hai orang-orang yang beriman, bertakwalah kepada Allah sebenar-benarnya takwa kepada-Nya; dan janganlah sekali-kali kamu mati melainkan dalam keadaan muslim.</p>
+      </div>
+
+      <div class="slide" data-title="Tafsir">
+        <h2>Tafsir Ayat</h2>
+        <p><b>Tafsir Ibnu Katsir:</b> Bertakwalah dengan sebenar-benarnya takwa kepada Allah, maksudnya selalu taat, mengingat-Nya, bersyukur, tidak ingkar terhadap nikmat-Nya, dan tidak melakukan maksiat.</p>
+        <p><b>Anas bin Malik:</b> Ciri orang bertakwa adalah menjaga lisannya dari perkataan buruk/kebohongan.</p>
+      </div>
+
+      <div class="slide" data-title="Cara Taqwa">
+        <h2>Cara Menjaga Taqwa</h2>
+        <ul>
+          <li>Memperbaiki shalat</li>
+          <li>Berkumpul dengan orang shalih</li>
+          <li>Memperbanyak dzikir</li>
+          <li>Banyak membaca Al-Qur’an</li>
+          <li>Evaluasi diri (muhasabah)</li>
+        </ul>
+      </div>
+
+      <div class="slide" data-title="Hadits">
+        <h2>Hadits tentang Taqwa</h2>
+        <p><i>"Bertaqwalah kepada Allah dimanapun kau berada, dan hendaknya setelah melakukan kejelekan engkau melakukan kebaikan niscaya kebaikan akan menghapus kejelekan. Serta bergaullah dengan orang lain dengan akhlak yang baik." (HR. Ahmad)</i></p>
+        <p style="margin-top:10px">Rasulullah memerintahkan untuk selalu bertaqwa dimanapun. Jika melakukan kesalahan, segera ganti dengan kebaikan agar kesalahan itu terhapus. Yang utama adalah taubat nasuha dan istighfar.</p>
+        <footer>✨ Jazakumullah Khairan Katsiran ✨<br><small>Dibuat oleh <b>Farell</b></small></footer>
+      </div>
+
+      <!-- Navigation Buttons -->
+      <div class="nav-btns">
+        <button id="prevBtn">⬅ Prev</button>
+        <button id="nextBtn">Next ➡</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PASSWORD = "527836";
+    const pwInput = document.getElementById("pw");
+    const enterBtn = document.getElementById("enterBtn");
+    const loginBox = document.getElementById("loginBox");
+    const slides = document.getElementById("slides");
+    const msg = document.getElementById("msg");
+
+    function unlock() {
+      if (pwInput.value.trim() === PASSWORD) {
+        loginBox.style.display = "none";
+        slides.style.display = "block";
+      } else {
+        msg.style.display = "block";
+        setTimeout(()=> msg.style.display="none",2000);
+      }
+    }
+    enterBtn.addEventListener("click", unlock);
+    pwInput.addEventListener("keyup", e=>{ if(e.key==="Enter") unlock(); });
+
+    // Slide navigation
+    let currentSlide = 0;
+    const slideEls = document.querySelectorAll(".slide");
+    const prevBtn = document.getElementById("prevBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const titleNav = document.getElementById("titleNav");
+
+    // Generate title buttons
+    slideEls.forEach((s, i)=>{
+      const btn = document.createElement("button");
+      btn.textContent = s.dataset.title;
+      if (i===0) btn.classList.add("active");
+      btn.addEventListener("click", ()=> showSlide(i));
+      titleNav.appendChild(btn);
+    });
+    const titleBtns = titleNav.querySelectorAll("button");
+
+    function showSlide(n) {
+      slideEls[currentSlide].classList.remove("active");
+      titleBtns[currentSlide].classList.remove("active");
+      currentSlide = (n + slideEls.length) % slideEls.length;
+      slideEls[currentSlide].classList.add("active");
+      titleBtns[currentSlide].classList.add("active");
+    }
+
+    prevBtn.addEventListener("click", ()=> showSlide(currentSlide-1));
+    nextBtn.addEventListener("click", ()=> showSlide(currentSlide+1));
+
+    // Keyboard support
+    document.addEventListener("keydown", e=>{
+      if (slides.style.display==="block") {
+        if (e.key==="ArrowRight") showSlide(currentSlide+1);
+        if (e.key==="ArrowLeft") showSlide(currentSlide-1);
+      }
+    });
+  </script>
+</body>
+</html>
